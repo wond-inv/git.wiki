@@ -6,8 +6,8 @@ mkdir gitfolder
 
 ** Configuring local and global variables
 
-git config --local user.email "wond.in@gmail.com"
-git config --global user.name "Alexandre"
+git config --local user.email "xxxx@gmail.com"
+git config --global user.name "xxxxx"
 
 ***** Starting folder sync with git
 cd gitfolder
@@ -41,7 +41,7 @@ ex. git remote add local /home/ubuntu/terraform/terraform-lab/gitclone/servidor/
 1) Create a Github repository
 2) push local repository to github
 3) create remote repo:
-4)  git remote add origin https://github.com/wond-inv/server-repo.git
+4)  git remote add origin https://github.com/xxxx/server-repo.git
 5) git push origin master (send to origin in github from master local)
 
 
